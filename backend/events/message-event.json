@@ -1,0 +1,8 @@
+{
+  "requestContext": {
+    "connectionId": "test-connection-id",
+    "eventType": "MESSAGE",
+    "routeKey": "$default"
+  },
+  "body": "{\"action\":\"sendMessage\",\"session_id\":\"test-session-123\",\"user_id\":\"test-user\",\"message\":\"Hello, chatbot!\"}"
+}

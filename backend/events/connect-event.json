@@ -1,0 +1,7 @@
+{
+  "requestContext": {
+    "connectionId": "test-connection-id",
+    "eventType": "CONNECT",
+    "routeKey": "$connect"
+  }
+}
